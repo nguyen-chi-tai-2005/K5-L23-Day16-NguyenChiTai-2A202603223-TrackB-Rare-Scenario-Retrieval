@@ -1,0 +1,22 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "A-017",
+  "track": "B",
+  "status": "completed",
+  "protocol": {
+    "pool": "coco-val2017-pool1500-seed42",
+    "evaluation_unit": "image",
+    "baseline": {
+      "name": "Lọc metadata nhãn đối tượng COCO (person + horse) xếp hạng theo tương tác hình học BBox",
+      "seed": null
+    },
+    "proposed": {
+      "name": "Truy vấn ngữ nghĩa đa phương thức với CLIP (openai/clip-vit-base-patch32)",
+      "seed": null
+    },
+    "split_rule": "Kiểm tra giấy phép Creative Commons trên toàn bộ 5.000 ảnh của MS COCO val2017, sau đó lấy mẫu ngẫu nhiên cố định 1.500 ảnh với seed=42 để chốt kho pool trước khi chạy truy vấn (không dùng kho pool để tinh chỉnh câu lệnh hay tham số).",
+    "verification_rule": "Mở kiểm tra trực tiếp từng ảnh kết quả và chỉ gán verified=true khi thỏa mãn đồng thời 3 điều kiện: (1) có ít nhất một người đang ngồi cưỡi trên lưng ngựa (không tính đứng cạnh hoặc dắt bộ), (2) ngựa là động vật thật (không tính ngựa đồ chơi, tượng hay tranh vẽ), và (3) bối cảnh diễn ra tại bãi biển với nền cát ven biển hoặc vùng nước/sóng biển lộ rõ.",
+    "k": 10,
+    "scenario": "Người cưỡi ngựa trên bãi biển (di chuyển trên bãi cát ven biển hoặc lội dọc mép sóng nước biển)."
+  }
+}

@@ -1,0 +1,6 @@
+# Raw COCO datasets & cached embeddings (do not redistribute restricted-license raw images)
+data/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
